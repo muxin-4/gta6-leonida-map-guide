@@ -1,25 +1,28 @@
-# GTA 6 Leonida Interactive Map & Coordinate Reference
+# GTA 6 Leonida Interactive Map, GeoGuessr & Coordinate Reference
 
 [![Open Interactive Map](https://img.shields.io/badge/Interactive%20Map-gta6streets.com-c81e68?style=for-the-badge)](https://gta6streets.com/)
-[![All Guides](https://img.shields.io/badge/Location%20Guides-22%20Walkthroughs-151b2b?style=for-the-badge)](https://gta6streets.com/guides)
+[![Play GTA 6 GeoGuessr](https://img.shields.io/badge/Play%20GeoGuessr-80%20Locations-38e8b0?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/geoguessr)
+[![All Guides](https://img.shields.io/badge/Location%20Guides-30%2B%20Walkthroughs-151b2b?style=for-the-badge)](https://gta6streets.com/guides)
+[![Español](https://img.shields.io/badge/Espa%C3%B1ol-Mapa%20GTA%206-ffb454?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/es/mapa-interactivo-gta-6)
 
-An open reference index and regional coordinate breakdown for **Grand Theft Auto VI's State of Leonida and Vice City**, accompanying the free browser-based **[GTA 6 Streets Interactive Map](https://gta6streets.com/)**.
+An open reference index and regional coordinate breakdown for **Grand Theft Auto VI's State of Leonida and Vice City**, accompanying the free browser-based **[GTA 6 Streets Interactive Map](https://gta6streets.com/)** and **[GTA 6 GeoGuessr Location Challenge](https://gta6streets.com/geoguessr)**.
 
 Unlike paywalled companion maps that cap free completion tracking at 100 locations, **[gta6streets.com](https://gta6streets.com/)** lets players track all **1,784+ named points of interest** across **4 independent save profiles** completely free with no account signup required.
 
 ---
 
-## Live Interactive Map Features
+## Live Interactive Tools
 
-- **Full Leonida Atlas:** **[https://gta6streets.com/](https://gta6streets.com/)**
-- **Dual 4K Base Maps:** Toggle between Street & Satellite Atlas tiles and the Visit Leonida 4K map.
+- **Full State of Leonida Interactive Map:** **[https://gta6streets.com/](https://gta6streets.com/)**
+- **NEW — Free GTA 6 GeoGuessr (5-Round Challenge):** **[https://gta6streets.com/geoguessr](https://gta6streets.com/geoguessr)** — Guess 80 verified trailer & street screenshots across all 5 Leonida counties, compete on the daily leaderboard, or send `?seed=` challenge links to friends.
+- **Dual 4K Base Maps:** Toggle between 6-tier Street & Satellite Atlas tiles and the Visit Leonida poster map.
 - **280+ Enterable Buildings Filter (`🚪 Enterable`):** Isolate walkable interiors in one click via **[gta6streets.com/?enterable=1](https://gta6streets.com/?enterable=1)**.
-- **In-Game vs. Real-Life Screenshots (`📷 Photos`):** Compare trailer screenshots with over 2,000 real-world Florida street counterparts across Miami, Miami Beach, Key Largo, Homestead, and Panama City.
-- **Route Distance Ruler & Shareable Pin Packs:** Measure driving or flight distances in meters, kilometers, and miles (`M` key) and share custom routes via `?plan=` links.
+- **In-Game vs. Real-Life Screenshots (`📷 Photos`):** Compare trailer screenshots with over 2,000 real-world South Florida street counterparts across Miami, Miami Beach, Key Largo, Homestead, and Panama City.
+- **Route Distance Ruler & Embed Widget:** Measure driving or boat crossings in meters, kilometers, and miles (`M` key), share `?plan=` links, or embed the map free on any wiki or blog (`&lt;/>` button).
 
 ---
 
-## Verified Leonida Gameplay & Robbery Guides
+## Complete Leonida Gameplay, Robbery & Sightseeing Guides
 
 | Category | Mapped Pins | Direct Guide & Coordinate Table | Map Layer Filter |
 | :--- | :---: | :--- | :--- |
@@ -27,10 +30,19 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 | **Gun Stores & Pawn & Gun** | 6 | [GTA 6 Gun Stores & Ammu-Nation Map](https://gta6streets.com/guides/gun-stores) | [View on Map](https://gta6streets.com/?feature=Weapon%20shops) |
 | **Banks & Pawn Fences** | 17 | [GTA 6 Banks, Fences & Robberies Guide](https://gta6streets.com/guides/banks) | [View on Map](https://gta6streets.com/?feature=Banks) |
 | **Towable ATMs** | 5 | [GTA 6 Towable ATMs & Winch Guide](https://gta6streets.com/guides/towable-atms) | [View on Map](https://gta6streets.com/?feature=Towable%20ATMs) |
-| **Convenience Stores & Gas** | 66 | [GTA 6 Convenience Stores, Uncle Jack's & Gas Map](https://gta6streets.com/guides/convenience-stores-gas-stations) | [View on Map](https://gta6streets.com/?feature=Convenience%20Stores) |
+| **Bars, Nightclubs & Lounges** | 41 | [GTA 6 Bars, Nightclubs & Jack of Hearts Map](https://gta6streets.com/guides/bars-nightclubs-entertainment) | [View on Map](https://gta6streets.com/?feature=Bars) |
+| **Restaurants & Hank's Waffles** | 96 | [GTA 6 Restaurants, Burger Shot & Diners Map](https://gta6streets.com/guides/restaurants-fast-food-diners) | [View on Map](https://gta6streets.com/?feature=Restaurants) |
+| **Hotels, Motels & Resorts** | 74 | [GTA 6 Hotels, Ocean View & Resorts Map](https://gta6streets.com/guides/hotels-motels-resorts) | [View on Map](https://gta6streets.com/?feature=Hotels) |
+| **Clothing, Barbers & Tattoos** | 30 | [GTA 6 Clothing Stores, Barbers & Tattoos Map](https://gta6streets.com/guides/clothing-barbers-tattoos) | [View on Map](https://gta6streets.com/?feature=Clothing) |
+| **Shopping Malls & Electronics** | 118 | [GTA 6 Malls, Gator Plaza & Pawn Shops Guide](https://gta6streets.com/guides/shops-malls-pawn-stores) | [View on Map](https://gta6streets.com/?feature=Shops) |
+| **Racetracks, Stadiums & Sports** | 125+ | [GTA 6 Gellhorn Raceway, Mud Club & Arenas](https://gta6streets.com/guides/racetracks-stadiums-sports) | [View on Map](https://gta6streets.com/?feature=Races%20%26%20Tracks) |
+| **Trains & Vice City Metromover** | 57 | [GTA 6 Trains, Metromover & Public Transit](https://gta6streets.com/guides/trains-metro-transit) | [View on Map](https://gta6streets.com/?feature=Rail%20%26%20metro) |
+| **Marinas, Docks & Waterways** | 16 | [GTA 6 Marinas, Boat Works & Airboat Docks](https://gta6streets.com/guides/marinas-boats-waterways) | [View on Map](https://gta6streets.com/?feature=Marinas) |
+| **Convenience Stores & Gas** | 66 | [GTA 6 Convenience Stores, Uncle Jack's & Gas](https://gta6streets.com/guides/convenience-stores-gas-stations) | [View on Map](https://gta6streets.com/?feature=Convenience%20Stores) |
 | **Mod Shops & Pay 'n' Sprays** | 7 | [GTA 6 Mod Shops, Resprays & Garages Guide](https://gta6streets.com/guides/mod-shops) | [View on Map](https://gta6streets.com/?feature=Mod%20Shops) |
 | **Police, Prisons & Hospitals** | 16 | [GTA 6 Police Stations, Leonida Prison & Hospitals](https://gta6streets.com/guides/police-stations-hospitals) | [View on Map](https://gta6streets.com/?feature=Police%20stations) |
 | **Airports & Airfields** | 12 | [GTA 6 Airports & Airfields Map Guide](https://gta6streets.com/guides/airports-airfields) | [View on Map](https://gta6streets.com/?feature=Airfields) |
+| **Landmarks & Real-Life Spots** | 458 | [GTA 6 Landmarks, Flash FM & Florida Counterparts](https://gta6streets.com/guides/landmarks-sightseeing-real-life) | [View on Map](https://gta6streets.com/?feature=Landmarks) |
 | **Enterable Buildings** | 280+ | [GTA 6 Enterable Buildings & Interiors Map](https://gta6streets.com/guides/enterable-buildings) | [View on Map](https://gta6streets.com/?enterable=1) |
 
 ---
@@ -40,10 +52,21 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 1. **Vice-Dale County (Southeast Metro):** [Vice City Metro Guide](https://gta6streets.com/vice-city) · [Ocean Beach](https://gta6streets.com/places/ocean-beach) · [Little Cuba](https://gta6streets.com/places/little-cuba) · [Port Vice City (VC Port)](https://gta6streets.com/places/vc-port) · [Tisha-Wocka Flea Market](https://gta6streets.com/places/tisha-wocka)
 2. **Mariana County (Southwest Wetlands & Keys):** [Leonida Keys & Key Lento](https://gta6streets.com/places/leonida-keys) · [Grassrivers & Watson Bay](https://gta6streets.com/places/grassrivers) · [Mandy's House Location](https://gta6streets.com/guides/mandy-location)
 3. **Kelly County (West Coast):** [Port Gellhorn & Draper Island](https://gta6streets.com/places/port-gellhorn)
-4. **Lummox & Leonard Counties (Northern Highlands & Lake Leonida):** [Mount Kalaga National Park](https://gta6streets.com/places/mount-kalaga) · [All 22 Map Guides](https://gta6streets.com/guides)
+4. **Lummox & Leonard Counties (Northern Highlands & Lake Leonida):** [Mount Kalaga National Park](https://gta6streets.com/places/mount-kalaga) · [Map Data Sources & Methodology](https://gta6streets.com/guides/map-data-sources) · [All Map Guides](https://gta6streets.com/guides)
+
+---
+
+## Guías en Español (Mapa Interactivo de GTA 6)
+
+- **[Mapa Interactivo de GTA 6: Leonida y Vice City](https://gta6streets.com/es/mapa-interactivo-gta-6)**
+- **[Mapa de Vice City en GTA 6: Barrios y Calles](https://gta6streets.com/es/vice-city-mapa)**
+- **[Pisos Francos y Casas en GTA 6](https://gta6streets.com/es/pisos-francos-propiedades)**
+- **[Tiendas de Armas y Ammu-Nation en GTA 6](https://gta6streets.com/es/tiendas-de-armas-ammu-nation)**
+- **[Edificios Entrables e Interiores (280+)](https://gta6streets.com/es/edificios-entrables-interiores)**
+- **[Ubicación de la Casa de Mandy en Key Lento](https://gta6streets.com/es/casa-mandy-gta-6)**
 
 ---
 
 ## Credits & Attribution
 
-GTA 6 Streets is an independent, unofficial fan-made interactive map and location tracker. Grand Theft Auto VI and Leonida trademarks belong to Rockstar Games / Take-Two Interactive; community coordinate & landmark research adapted from [gtadb.org](https://github.com/rolux/gtadb.org) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+GTA 6 Streets is an independent, unofficial fan-made interactive map and location tracker, not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto VI and Leonida marks belong to Rockstar Games; community coordinate & landmark research adapted from [gtadb.org](https://github.com/rolux/gtadb.org) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
