@@ -1,37 +1,40 @@
-# GTA 6 Leonida Interactive Map, GeoGuessr & Coordinate Reference
+# GTA 6 Leonida Interactive Map, Trophies, Databases & Coordinate Reference
 
 [![Open Interactive Map](https://img.shields.io/badge/Interactive%20Map-gta6streets.com-c81e68?style=for-the-badge)](https://gta6streets.com/)
+[![55 Trophies](https://img.shields.io/badge/55%20Trophies-Platinum%20Tracker-fbbf24?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/trophies)
 [![100% Checklist](https://img.shields.io/badge/100%25%20Checklist-91%20Missions-60a5fa?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/checklist)
-[![Vehicles DB](https://img.shields.io/badge/Vehicles%20DB-3--Way%20Compare-f59e0b?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/vehicles)
-[![Weapons DB](https://img.shields.io/badge/Weapons%20DB-Loadout%20Planner-ef4444?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/weapons)
+[![100 Vehicles DB](https://img.shields.io/badge/100%20Vehicles-3--Way%20Compare-f59e0b?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/vehicles)
+[![Weapons DB](https://img.shields.io/badge/28%20Weapons-Trunk%20Planner-ef4444?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/weapons)
 [![Cheat Codes](https://img.shields.io/badge/Cheat%20Codes-PS5%20%26%20Xbox-a855f7?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/cheats)
-[![Play GTA 6 GeoGuessr](https://img.shields.io/badge/Play%20GeoGuessr-80%20Locations-38e8b0?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/geoguessr)
+[![Play GTA 6 GeoGuessr](https://img.shields.io/badge/Play%20GeoGuessr-Leonida%20Streets-38e8b0?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/geoguessr)
 [![All Guides](https://img.shields.io/badge/Location%20Guides-30%2B%20Walkthroughs-151b2b?style=for-the-badge)](https://gta6streets.com/guides)
-[![Español](https://img.shields.io/badge/Espa%C3%B1ol-Mapa%20GTA%206-ffb454?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/es/mapa-interactivo-gta-6)
+[![Español](https://img.shields.io/badge/Espa%C3%B1ol-Suite%20GTA%206-ffb454?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/es/mapa-interactivo-gta-6)
+[![Português PT-BR](https://img.shields.io/badge/Portugu%C3%AAs-Suite%20PT--BR-22c55e?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/pt/mapa-interativo-gta-6)
 
-An open reference index and regional coordinate breakdown for **Grand Theft Auto VI's State of Leonida and Vice City**, accompanying the free browser-based **[GTA 6 Streets Interactive Map](https://gta6streets.com/)** and **[GTA 6 GeoGuessr Location Challenge](https://gta6streets.com/geoguessr)**.
+An open reference index and regional coordinate breakdown for **Grand Theft Auto VI's State of Leonida and Vice City**, accompanying the free browser-based **[GTA 6 Streets Interactive Map](https://gta6streets.com/)**, **[55 Trophies Tracker](https://gta6streets.com/trophies)**, and **[GTA 6 GeoGuessr Location Challenge](https://gta6streets.com/geoguessr)**.
 
-Unlike paywalled companion maps that cap free completion tracking at 100 locations, **[gta6streets.com](https://gta6streets.com/)** lets players track all **1,830+ named points of interest** across **4 independent save profiles** completely free with no account signup required.
+Unlike paywalled companion maps that cap free completion tracking at 100 locations, **[gta6streets.com](https://gta6streets.com/)** lets players track all **1,850+ named points of interest** across **4 independent save profiles** with **10-Char Sync** completely free and no account signup required.
 
 ---
 
-## Interactive Tools & Databases (100% Free, Zero Paywall)
+## Interactive Tools & Live Links (100% Free, Zero Paywall)
 
 | Tool / Database | Key Features | Direct Link |
 | :--- | :--- | :--- |
-| **Full Leonida Interactive Map** | `1,830+` pins, 5 base maps, zero marker cap & 4 save profiles | [gta6streets.com](https://gta6streets.com/) |
-| **100% Completion & Platinum Trophy Checklist** | 91 Story Missions + 35 Milestones + 10-Char Sync Code | [gta6streets.com/checklist](https://gta6streets.com/checklist) |
-| **GTA 6 Vehicles Database** | Vehicle stats, 3-Way Comparison & Free Spawn Locations | [gta6streets.com/vehicles](https://gta6streets.com/vehicles) |
-| **GTA 6 Weapons Database** | Weapon stats & On-Foot / Car Trunk Loadout Planner | [gta6streets.com/weapons](https://gta6streets.com/weapons) |
-| **GTA 6 Cheat Codes** | PS5 / Xbox Switcher + Interactive D-Pad Combo Trainer | [gta6streets.com/cheats](https://gta6streets.com/cheats) |
-| **GTA 6 GeoGuessr Daily Challenge** | 80 verified trailer & street screenshots across 5 counties | [gta6streets.com/geoguessr](https://gta6streets.com/geoguessr) |
+| **GTA 6 Interactive Map** | 1,850+ Named Pins, Unlimited Free Checkmarks, 11 Meditation Spots, Secret Radio Posters, 4 Save Profiles & 10-Char Sync | [gta6streets.com](https://gta6streets.com/) |
+| **GTA 6 All 55 Trophies & Achievements Tracker** | "Vice Got a Price!" Platinum + Ch. 1 Meditation Alert + Secret Radio WAiNK Pins | [gta6streets.com/trophies](https://gta6streets.com/trophies) |
+| **GTA 6 100% Completion Checklist** | "A Long Road" 35 Official Weighted Milestones & All 91 Story Missions | [gta6streets.com/checklist](https://gta6streets.com/checklist) |
+| **100 GTA 6 Vehicles Database** | Photos, Real-Life Cars, MPH/KMH 3-Way Compare & Free Standout Spawns | [gta6streets.com/vehicles](https://gta6streets.com/vehicles) |
+| **GTA 6 Weapons & Realistic Car Trunk Loadout Planner** | 28 Weapons + 42 Shooting Range Golds | [gta6streets.com/weapons](https://gta6streets.com/weapons) |
+| **GTA 6 PS5 & Xbox Cheat Codes** | PS5 & Xbox Switcher + D-Pad Combo Trainer | [gta6streets.com/cheats](https://gta6streets.com/cheats) |
+| **GTA 6 Leonida Street GeoGuessr Game** | Guess verified Leonida street & trailer locations across all 5 counties | [gta6streets.com/geoguessr](https://gta6streets.com/geoguessr) |
 
 ---
 
 ## Live Interactive Tools
 
 - **Full State of Leonida Interactive Map:** **[https://gta6streets.com/](https://gta6streets.com/)**
-- **NEW — Free GTA 6 GeoGuessr (5-Round Challenge):** **[https://gta6streets.com/geoguessr](https://gta6streets.com/geoguessr)** — Guess 80 verified trailer & street screenshots across all 5 Leonida counties, compete on the daily leaderboard, or send `?seed=` challenge links to friends.
+- **Free GTA 6 GeoGuessr (5-Round Challenge):** **[https://gta6streets.com/geoguessr](https://gta6streets.com/geoguessr)** — Guess verified trailer & street screenshots across all 5 Leonida counties, compete on the daily leaderboard, or send `?seed=` challenge links to friends.
 - **Dual 4K Base Maps:** Toggle between 6-tier Street & Satellite Atlas tiles and the Visit Leonida poster map (5 total base map layers).
 - **280+ Enterable Buildings Filter (`🚪 Enterable`):** Isolate walkable interiors in one click via **[gta6streets.com/?enterable=1](https://gta6streets.com/?enterable=1)**.
 - **In-Game vs. Real-Life Screenshots (`📷 Photos`):** Compare trailer screenshots with over 2,000 real-world South Florida street counterparts across Miami, Miami Beach, Key Largo, Homestead, and Panama City.
@@ -75,12 +78,13 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 
 ---
 
-## Guías en Español (Mapa Interactivo de GTA 6)
+## Español (ES) Suite — Mapa, Trofeos y Guías de GTA 6
 
-- **[Mapa Interactivo de GTA 6: Leonida y Vice City](https://gta6streets.com/es/mapa-interactivo-gta-6)**
-- **[Lista de 100% Completado y Trofeo Platino en GTA 6 (91 Misiones y 35 Hitos)](https://gta6streets.com/es/lista-100-completado-gta-6)**
-- **[Base de Datos de Vehículos de GTA 6, Comparador y Spawns Gratis](https://gta6streets.com/es/vehiculos-gta-6)**
-- **[Base de Datos de Armas de GTA 6 y Planificador de Equipamiento](https://gta6streets.com/es/armas-gta-6)**
+- **[Mapa Interactivo de GTA 6: Leonida y Vice City (1,850+ Pines)](https://gta6streets.com/es/mapa-interactivo-gta-6)**
+- **[Todos los 55 Trofeos y Logros de GTA 6 (Platino y Secretos)](https://gta6streets.com/es/trofeos-logros-gta-6)**
+- **[Lista de 100% Completado en GTA 6 (91 Misiones y 35 Hitos)](https://gta6streets.com/es/lista-100-completado-gta-6)**
+- **[Base de Datos de 100 Vehículos de GTA 6 y Spawns Gratis](https://gta6streets.com/es/vehiculos-gta-6)**
+- **[Base de Datos de 28 Armas de GTA 6 y Planificador de Maletero](https://gta6streets.com/es/armas-gta-6)**
 - **[Trucos y Códigos de GTA 6 (PS5 / Xbox + Entrenador de Cruceta)](https://gta6streets.com/es/trucos-gta-6-codigos)**
 - **[Guía de Coleccionables 100%: 24 Flamencos, 130 Saltos Únicos y 8 Extraños](https://gta6streets.com/es/coleccionables-flamencos-saltos-gta-6)**
 - **[Mapa de Vice City en GTA 6: Barrios y Calles](https://gta6streets.com/es/vice-city-mapa)**
@@ -88,6 +92,17 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 - **[Tiendas de Armas y Ammu-Nation en GTA 6](https://gta6streets.com/es/tiendas-de-armas-ammu-nation)**
 - **[Edificios Entrables e Interiores (280+)](https://gta6streets.com/es/edificios-entrables-interiores)**
 - **[Ubicación de la Casa de Mandy en Key Lento](https://gta6streets.com/es/casa-mandy-gta-6)**
+
+---
+
+## Português (PT-BR) Suite — Mapa, Troféus e Detonado GTA 6
+
+- **[Mapa Interativo de GTA 6: Leonida e Vice City (1.850+ Pins)](https://gta6streets.com/pt/mapa-interativo-gta-6)**
+- **[Todos os 55 Troféus e Conquistas de GTA 6 (Platina e Secretos)](https://gta6streets.com/pt/trofeus-conquistas-gta-6)**
+- **[Detonado 100% de GTA 6: Checklist das 91 Missões e 35 Marcos](https://gta6streets.com/pt/detonado-100-gta-6)**
+- **[Banco de Dados de 100 Veículos e Carros de GTA 6 + Spawns Grátis](https://gta6streets.com/pt/veiculos-carros-gta-6)**
+- **[Banco de Dados de 28 Armas de GTA 6 e Planejador de Porta-Malas](https://gta6streets.com/pt/armas-gta-6)**
+- **[Códigos e Macetes de GTA 6 (PS5 / Xbox + Treinador D-Pad)](https://gta6streets.com/pt/codigos-macetes-gta-6)**
 
 ---
 
