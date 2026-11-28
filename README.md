@@ -9,13 +9,14 @@
 [![22 Radio Stations](https://img.shields.io/badge/22%20Radio%20Stations-Soundtrack%20%26%20WAiNK-ec4899?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/radio)
 [![Cheat Codes](https://img.shields.io/badge/Cheat%20Codes-PS5%20%26%20Xbox-a855f7?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/cheats)
 [![Play GTA 6 GeoGuessr](https://img.shields.io/badge/Play%20GeoGuessr-Leonida%20Streets-38e8b0?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/geoguessr)
+[![Play GTA 6 Car Guessr](https://img.shields.io/badge/Play%20Car%20Guessr-Daily%203.4x%20Zoom-06b6d4?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/car-guessr)
 [![All Guides](https://img.shields.io/badge/Location%20Guides-30%2B%20Walkthroughs-151b2b?style=for-the-badge)](https://gta6streets.com/guides)
 [![Español](https://img.shields.io/badge/Espa%C3%B1ol-Suite%20GTA%206-ffb454?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/es/mapa-interactivo-gta-6)
 [![Português PT-BR](https://img.shields.io/badge/Portugu%C3%AAs-Suite%20PT--BR-22c55e?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/pt/mapa-interativo-gta-6)
 
-An open reference index and regional coordinate breakdown for **Grand Theft Auto VI's State of Leonida and Vice City**, accompanying the free browser-based **[GTA 6 Streets Interactive Map](https://gta6streets.com/)**, **[55 Trophies Tracker](https://gta6streets.com/trophies)**, and **[GTA 6 GeoGuessr Location Challenge](https://gta6streets.com/geoguessr)**.
+An open reference index and regional coordinate breakdown for **Grand Theft Auto VI's State of Leonida and Vice City**, accompanying the free browser-based **[GTA 6 Streets Interactive Map](https://gta6streets.com/)**, **[55 Trophies Tracker](https://gta6streets.com/trophies)**, **[GTA 6 GeoGuessr Location Challenge](https://gta6streets.com/geoguessr)**, and **[Daily GTA 6 Car Guessr](https://gta6streets.com/car-guessr)** across **74 live EN/ES/PT-BR pages**.
 
-Unlike paywalled companion maps that cap free completion tracking at 100 locations, **[gta6streets.com](https://gta6streets.com/)** lets players track all **1,850+ named points of interest** across **4 independent save profiles** with **10-Char Sync** completely free and no account signup required.
+Unlike paywalled companion maps that impose 50-pin or 100-pin free limits, **[gta6streets.com](https://gta6streets.com/)** is **100% free with zero 50-pin paywalls**, letting players track all **1,850+ named points of interest** across **4 independent save profiles** with **10-Char Sync**, plan routes with the **Multi-Stop Farming Route Builder (`🧭`)** (live driving, boat, and helicopter ETAs), and install **Fullscreen Phone Second-Screen PWA Mode** with no account signup required.
 
 ---
 
@@ -23,7 +24,8 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 
 | Tool / Database | Key Features | Direct Link |
 | :--- | :--- | :--- |
-| **GTA 6 Interactive Map** | 1,850+ Named Pins, Unlimited Free Checkmarks, 11 Meditation Spots, Secret Radio Posters, 4 Save Profiles & 10-Char Sync | [gta6streets.com](https://gta6streets.com/) |
+| **GTA 6 Interactive Map** | 1,850+ Named Pins, Zero 50-Pin Paywalls, Multi-Stop Farming Route Builder (`🧭`) with Driving/Boat/Helicopter ETAs, Fullscreen Phone Second-Screen PWA Mode, 74 Live EN/ES/PT-BR Pages, 4 Save Profiles & 10-Char Sync | [gta6streets.com](https://gta6streets.com/) |
+| **Daily GTA 6 Car Guessr** | Progressive 3.4× photo zoom challenge across 100 confirmed GTA 6 vehicles with Wordle/LoLdle color-coded attribute clues & daily streak sharing | [gta6streets.com/car-guessr](https://gta6streets.com/car-guessr) |
 | **GTA 6 All 55 Trophies & Achievements Tracker** | "Vice Got a Price!" Platinum + Ch. 1 Meditation Alert + Secret Radio WAiNK Pins | [gta6streets.com/trophies](https://gta6streets.com/trophies) |
 | **GTA 6 100% Completion Checklist** | "A Long Road" 35 Official Weighted Milestones & All 91 Story Missions | [gta6streets.com/checklist](https://gta6streets.com/checklist) |
 | **100 GTA 6 Vehicles Database** | Photos, Real-Life Cars, MPH/KMH 3-Way Compare & Free Standout Spawns | [gta6streets.com/vehicles](https://gta6streets.com/vehicles) |
@@ -37,12 +39,14 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 
 ## Live Interactive Tools
 
-- **Full State of Leonida Interactive Map:** **[https://gta6streets.com/](https://gta6streets.com/)**
+- **Full State of Leonida Interactive Map:** **[https://gta6streets.com/](https://gta6streets.com/)** — **74 live EN/ES/PT-BR pages**, 100% free with **zero 50-pin paywalls**.
+- **Daily GTA 6 Car Guessr:** **[https://gta6streets.com/car-guessr](https://gta6streets.com/car-guessr)** — Progressive **3.4× photo zoom** challenge across **100 confirmed GTA 6 vehicles** with Wordle/LoLdle color-coded attribute clues & daily streak sharing.
 - **Free GTA 6 GeoGuessr (5-Round Challenge):** **[https://gta6streets.com/geoguessr](https://gta6streets.com/geoguessr)** — Guess verified trailer & street screenshots across all 5 Leonida counties, compete on the daily leaderboard, or send `?seed=` challenge links to friends.
+- **Multi-Stop Farming Route Builder (`🧭`) & Distance Ruler:** Chain multi-stop collectible & farming loops with **live driving, boat, and helicopter ETAs**, measure distances in meters, kilometers, and miles (`M` key), share `?plan=` links, or embed the map free on any wiki or blog (`&lt;/&gt;` button).
+- **Fullscreen Phone Second-Screen PWA Mode:** Installable mobile web app with a fullscreen second-screen layout so players can keep the map open beside their console or PC without browser chrome.
 - **Dual 4K Base Maps:** Toggle between 6-tier Street & Satellite Atlas tiles and the Visit Leonida poster map (5 total base map layers).
 - **280+ Enterable Buildings Filter (`🚪 Enterable`):** Isolate walkable interiors in one click via **[gta6streets.com/?enterable=1](https://gta6streets.com/?enterable=1)**.
 - **In-Game vs. Real-Life Screenshots (`📷 Photos`):** Compare trailer screenshots with over 2,000 real-world South Florida street counterparts across Miami, Miami Beach, Key Largo, Homestead, and Panama City.
-- **Route Distance Ruler & Embed Widget:** Measure driving or boat crossings in meters, kilometers, and miles (`M` key), share `?plan=` links, or embed the map free on any wiki or blog (`&lt;/>` button).
 
 ---
 
@@ -85,6 +89,7 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 ## Español (ES) Suite — Mapa, Trofeos y Guías de GTA 6
 
 - **[Mapa Interactivo de GTA 6: Leonida y Vice City (1,850+ Pines)](https://gta6streets.com/es/mapa-interactivo-gta-6)**
+- **[Daily GTA 6 Car Guessr en Español — Adivina el Coche de GTA 6 (Zoom 3.4× y Pistas)](https://gta6streets.com/es/adivina-coche-gta-6)**
 - **[Todos los 55 Trofeos y Logros de GTA 6 (Platino y Secretos)](https://gta6streets.com/es/trofeos-logros-gta-6)**
 - **[Lista de 100% Completado en GTA 6 (91 Misiones y 35 Hitos)](https://gta6streets.com/es/lista-100-completado-gta-6)**
 - **[Base de Datos de 100 Vehículos de GTA 6 y Spawns Gratis](https://gta6streets.com/es/vehiculos-gta-6)**
@@ -104,6 +109,7 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 ## Português (PT-BR) Suite — Mapa, Troféus e Detonado GTA 6
 
 - **[Mapa Interativo de GTA 6: Leonida e Vice City (1.850+ Pins)](https://gta6streets.com/pt/mapa-interativo-gta-6)**
+- **[Daily GTA 6 Car Guessr em Português — Adivinhe o Carro de GTA 6 (Zoom 3.4× e Dicas)](https://gta6streets.com/pt/adivinhe-carro-gta-6)**
 - **[Todos os 55 Troféus e Conquistas de GTA 6 (Platina e Secretos)](https://gta6streets.com/pt/trofeus-conquistas-gta-6)**
 - **[Detonado 100% de GTA 6: Checklist das 91 Missões e 35 Marcos](https://gta6streets.com/pt/detonado-100-gta-6)**
 - **[Banco de Dados de 100 Veículos e Carros de GTA 6 + Spawns Grátis](https://gta6streets.com/pt/veiculos-carros-gta-6)**
