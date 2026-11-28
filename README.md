@@ -5,6 +5,8 @@
 [![100% Checklist](https://img.shields.io/badge/100%25%20Checklist-91%20Missions-60a5fa?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/checklist)
 [![100 Vehicles DB](https://img.shields.io/badge/100%20Vehicles-3--Way%20Compare-f59e0b?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/vehicles)
 [![Weapons DB](https://img.shields.io/badge/28%20Weapons-Trunk%20Planner-ef4444?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/weapons)
+[![Wildlife Compendium](https://img.shields.io/badge/100%20Species-Wildlife%20%26%20Hunting-10b981?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/wildlife)
+[![22 Radio Stations](https://img.shields.io/badge/22%20Radio%20Stations-Soundtrack%20%26%20WAiNK-ec4899?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/radio)
 [![Cheat Codes](https://img.shields.io/badge/Cheat%20Codes-PS5%20%26%20Xbox-a855f7?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/cheats)
 [![Play GTA 6 GeoGuessr](https://img.shields.io/badge/Play%20GeoGuessr-Leonida%20Streets-38e8b0?style=for-the-badge&labelColor=151b2b)](https://gta6streets.com/geoguessr)
 [![All Guides](https://img.shields.io/badge/Location%20Guides-30%2B%20Walkthroughs-151b2b?style=for-the-badge)](https://gta6streets.com/guides)
@@ -26,6 +28,8 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 | **GTA 6 100% Completion Checklist** | "A Long Road" 35 Official Weighted Milestones & All 91 Story Missions | [gta6streets.com/checklist](https://gta6streets.com/checklist) |
 | **100 GTA 6 Vehicles Database** | Photos, Real-Life Cars, MPH/KMH 3-Way Compare & Free Standout Spawns | [gta6streets.com/vehicles](https://gta6streets.com/vehicles) |
 | **GTA 6 Weapons & Realistic Car Trunk Loadout Planner** | 28 Weapons + 42 Shooting Range Golds | [gta6streets.com/weapons](https://gta6streets.com/weapons) |
+| **GTA 6 Wildlife Compendium & Bret's 15 Hunting Decks** | Fast 100-Species Binocular Route, Snapmatic Legendaries & Free SM-69 Rifle | [gta6streets.com/wildlife](https://gta6streets.com/wildlife) |
+| **All 22 GTA 6 Radio Stations & Soundtrack Finder** | Celebrity Hosts + Secret WAiNK Poster Unlocks for The Vault & Sniper of La Perle | [gta6streets.com/radio](https://gta6streets.com/radio) |
 | **GTA 6 PS5 & Xbox Cheat Codes** | PS5 & Xbox Switcher + D-Pad Combo Trainer | [gta6streets.com/cheats](https://gta6streets.com/cheats) |
 | **GTA 6 Leonida Street GeoGuessr Game** | Guess verified Leonida street & trailer locations across all 5 counties | [gta6streets.com/geoguessr](https://gta6streets.com/geoguessr) |
 
@@ -85,6 +89,8 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 - **[Lista de 100% Completado en GTA 6 (91 Misiones y 35 Hitos)](https://gta6streets.com/es/lista-100-completado-gta-6)**
 - **[Base de Datos de 100 Vehículos de GTA 6 y Spawns Gratis](https://gta6streets.com/es/vehiculos-gta-6)**
 - **[Base de Datos de 28 Armas de GTA 6 y Planificador de Maletero](https://gta6streets.com/es/armas-gta-6)**
+- **[Compendio de 100 Animales y 15 Plataformas de Caza de Bret en GTA 6 (Rifle SM-69 Gratis)](https://gta6streets.com/es/animales-caza-gta-6)**
+- **[Todas las 22 Emisoras de Radio y Canciones de GTA 6 (Pósteres Secretos WAiNK)](https://gta6streets.com/es/emisoras-radio-canciones-gta-6)**
 - **[Trucos y Códigos de GTA 6 (PS5 / Xbox + Entrenador de Cruceta)](https://gta6streets.com/es/trucos-gta-6-codigos)**
 - **[Guía de Coleccionables 100%: 24 Flamencos, 130 Saltos Únicos y 8 Extraños](https://gta6streets.com/es/coleccionables-flamencos-saltos-gta-6)**
 - **[Mapa de Vice City en GTA 6: Barrios y Calles](https://gta6streets.com/es/vice-city-mapa)**
@@ -102,6 +108,8 @@ Unlike paywalled companion maps that cap free completion tracking at 100 locatio
 - **[Detonado 100% de GTA 6: Checklist das 91 Missões e 35 Marcos](https://gta6streets.com/pt/detonado-100-gta-6)**
 - **[Banco de Dados de 100 Veículos e Carros de GTA 6 + Spawns Grátis](https://gta6streets.com/pt/veiculos-carros-gta-6)**
 - **[Banco de Dados de 28 Armas de GTA 6 e Planejador de Porta-Malas](https://gta6streets.com/pt/armas-gta-6)**
+- **[Compêndio de 100 Animais e 15 Plataformas de Caça de Bret em GTA 6 (Rifle SM-69 Grátis)](https://gta6streets.com/pt/animais-caca-gta-6)**
+- **[Todas as 22 Rádios e Músicas de GTA 6 (Pôsteres Secretos WAiNK)](https://gta6streets.com/pt/radios-musicas-gta-6)**
 - **[Códigos e Macetes de GTA 6 (PS5 / Xbox + Treinador D-Pad)](https://gta6streets.com/pt/codigos-macetes-gta-6)**
 
 ---
